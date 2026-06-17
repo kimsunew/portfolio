@@ -1,0 +1,21 @@
+* { margin: 0; padding: 0; vertical-align: top; }
+li { list-style: none; }
+a { text-decoration: none; }
+p { word-break: keep-all;}
+p::selection {
+  color: #ffd045; background-color: #f03232;
+}
+img { 
+    border: 0; max-width: 100%;
+ -webkit-user-drag: none;
+ -khtml-user-drag: none;
+ -moz-user-drag: none;
+ -o-user-drag: none;
+ user-drag: none; 
+}
+input, select { appearance: none; outline: none; }
+body {
+    font-family: "Pretendard Variable", Pretendard, sans-serif;
+    max-width: 1920px; min-width: 320px; margin: 0 auto;
+    background: url(../images/background_grid_.jpg) repeat ;
+}
